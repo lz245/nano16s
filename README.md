@@ -301,6 +301,13 @@ nano16s itself is archived on Zenodo: <https://doi.org/10.5281/zenodo.22031297> 
 always resolves to the latest release, and each release also has its own. See
 [CITATION.cff](CITATION.cff).
 
+## Funding
+
+This material is based upon work that is supported by the National Institute of Food and
+Agriculture, U.S. Department of Agriculture, Hatch Multistate projects under accession numbers
+7002434 (MIS-322430) and 7008102 (MIS-300005). This publication is a contribution of the
+Mississippi Agricultural and Forestry Experiment Station, Mississippi State University.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
